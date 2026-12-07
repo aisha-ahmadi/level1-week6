@@ -1,12 +1,12 @@
 # Level 1 — Week 6
 
-This starter is intentionally incomplete. Replace TODOs with your own work and actual observations before submission. The root landing page and exercise navigation already work; they do not complete the exercises.
+This project contains the completed exercises for Level 1 Week 6 and the Moonlight Makers fictional workshop finder mini project.
 
 **Due:** Sunday, December 6, 2026, 10:59 p.m. CST (America/Tegucigalpa).
 
-**Student repository:** TODO: `https://github.com/YOUR-USERNAME/level1-week6`
+**Student repository** : `https://github.com/aisha-ahmadi/level1-week6`
 
-**Live mini-project:** TODO: `https://YOUR-USERNAME.github.io/level1-week6/mini-project/`
+**Live mini-project** : `https://aisha-ahmadi.github.io/level1-week6/mini-project/`
 
 ## Start here
 
@@ -38,18 +38,18 @@ Open [the landing page](index.html) from Finder/File Explorer in your browser. F
 
 Publish **your student repository** using GitHub Settings → Pages → Deploy from a branch → `main` → `/ (root)`. The root `index.html` links to `mini-project/`; that folder's `index.html` is the app.
 
-- Actual live mini-project URL: TODO
-- Deployment source: TODO: verify `main`, `/ (root)`
-- Source-code commit tested on Pages (hash or commit URL): TODO
-- Date of deployed checks: TODO
+- Actual live mini-project URL: `https://aisha-ahmadi.github.io/level1-week6/mini-project/`
+- Deployment source: verify `main`, `/ (root)` -> `VERIFIED`
+- Source-code commit tested on Pages (hash or commit URL): `b5ed8c6`
+- Date of deployed checks: `December 6, 2026`
 - Deployed observations are recorded in: [mini-project/TESTS.md](mini-project/TESTS.md)
-- Latest documentation pushed and Pages status checked: TODO
+- Latest documentation pushed and Pages status checked: `documentation pushed and Pages status verified.`
 
 A successful push is not a successful deployment. Test the actual live mini-project, complete its deployed test table, and commit/push your notes. Documentation may produce a later commit; identify the code deployment tested and retest if code changes.
 
 ## Your short explanation
 
-The `daily-exercises/` folders contain progressively smaller practice exercises, while `mini-project/` is the larger, complete workshop-finder application. One important Week 6 skill is separating data matching from DOM rendering: a function finds or preserves array data, and another function safely clears and rebuilds the visible list. Publication is still pending, so repository and live-URL details remain TODOs until GitHub Pages is configured and tested.
+The `daily-exercises/` folders contain progressively smaller practice exercises, while `mini-project/` is the larger, complete workshop-finder application. One important Week 6 skill is separating data matching from DOM rendering: a function finds or preserves array data, and another function safely clears and rebuilds the visible list. Github Pages is now configured and tested.
 
 ## Moodle submission
 

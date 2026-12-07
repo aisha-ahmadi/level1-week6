@@ -22,17 +22,17 @@
 
 ## Publishing status
 
-- Root public repository URL: TODO
-- Actual live mini-project URL: TODO
-- Verified Pages branch/folder: TODO
-- Tested source-code commit: TODO
-- Deployed browser/date: TODO
-- Remaining issue: The app implementation and local verification are complete, but GitHub repository URL, Pages deployment, and live deployed testing require the user's publication step.
+- Root public repository URL: `https://github.com/aisha-ahmadi/level1-week6`
+- Actual live mini-project URL: `https://aisha-ahmadi.github.io/level1-week6/mini-project/`
+- Verified Pages branch/folder: `main / (root)`
+- Tested source-code commit: `b5ed8c6`
+- Deployed browser/date: `December 6, 2026, Microsoft Edge Version 158.0`
+- Remaining issue: The app implementation and local/live verification are complete. `No known remaining issue`
 
 ## Ready for review
 
 - [x] Own theme, purpose, acceptance criteria, and three records are documented.
 - [x] Functions, form, safe rendering, search states, and source preservation work.
-- [ ] Local and deployed tables contain real observations for all required checks.
+- [x] Local and deployed tables contain real observations for all required checks.
 - [x] Labels, keyboard focus, polite status, and both widths are checked locally.
-- [ ] Root landing navigation and live URL evidence are verified.
+- [x] Root landing navigation and live URL evidence are verified.

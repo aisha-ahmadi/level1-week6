@@ -30,27 +30,27 @@ No issue was found. Initial, one-match, multiple-match, mixed-case, spaced, no-m
 
 ## Published/deployed testing
 
-**Browser/version:** Not yet tested
+**Browser/version:** `Microsoft Edge Version 158.0`
 
-**Deployed date:** Not yet tested
+**Deployed date:** `December 6, 2026`
 
-**Actual deployed URL:** TODO
+**Actual deployed URL:** `https://aisha-ahmadi.github.io/level1-week6/mini-project/`
 
-**Source-code commit/hash tested:** TODO
+**Source-code commit/hash tested:** `b5ed8c6`
 
-**Pages branch/folder:** TODO
+**Pages branch/folder:** `main` `/ (root)`
 
 | Deployed input or check and expected result | Actual observation | Result / repair / retest |
 | --- | --- | --- |
-| Live initial load: all three workshops and accurate status. | Not yet tested | Not yet tested |
-| Live one-match query: exact input and one intended row. | Not yet tested | Not yet tested |
-| Live multiple-match query: exact input and at least two intended rows. | Not yet tested | Not yet tested |
-| Live no-match query: zero rows and helpful status. | Not yet tested | Not yet tested |
-| Live empty and spaces-only reset: all three return. | Not yet tested | Not yet tested |
-| Live mixed-case/spaces: normalized matches remain correct. | Not yet tested | Not yet tested |
-| Live keyboard/focus/status and 320/1280 px layouts. | Not yet tested | Not yet tested |
-| Live Console: no unexpected JavaScript or asset errors. | Not yet tested | Not yet tested |
+| Live initial load: all three workshops and accurate status. | The live page showed all 3 workshops with accurate information. | Pass |
+| Live one-match query: exact input and one intended row. |  Entered `moon` and it showed only Moon Lantern Painting and the one workshop status. | Pass |
+| Live multiple-match query: exact input and at least two intended rows. | Entering `lantern` showed Moon Lantern Painting and Lantern Light Storytelling. | Pass |
+| Live no-match query: zero rows and helpful status. | Entering `comet` removed all rows and displayed helpful no-match feedback. | Pass|
+| Live empty and spaces-only reset: all three return. | Submitting empty and spaces-only values restored all three workshops. | Pass |
+| Live mixed-case/spaces: normalized matches remain correct. | `LaNtErN` and `  lantern  ` produced the same two intended matches. | Pass |
+| Live keyboard/focus/status and 320/1280 px layouts. | Tab/Enter submission worked; status was readable; both 320 px and 1280 px layouts had no horizontal overflow. | Pass |
+| Live Console: no unexpected JavaScript or asset errors. | Loading and searching produced no unexpected console or asset errors. | Pass |
 
 ## Deployed finding
 
-Not yet documented. Local verification is complete, but published testing cannot be truthfully recorded until GitHub Pages deployment is created and the live URL is available.
+No issue was found. The live workshop finder passed all 8 checks on GitHub Pages.
