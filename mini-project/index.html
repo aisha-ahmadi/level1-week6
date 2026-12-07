@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moonlight Makers — Fictional Workshop Finder</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Moonlight Makers Workshop Finder</h1>
+  </header>
+
+  <main>
+    <section aria-labelledby="finder-heading">
+      <h2 id="finder-heading">Find a Creative Workshop</h2>
+      <p>Search workshops by title. Entering nothing or only spaces restores every workshop.</p>
+
+      <form id="workshop-search-form">
+        <label for="workshop-query">Workshop title</label>
+        <input id="workshop-query" name="query" type="text" autocomplete="off" placeholder="Try lantern">
+        <button type="submit">Find workshops</button>
+      </form>
+
+      <ul id="workshop-list" aria-label="Matching fictional workshops"></ul>
+      <p id="workshop-status" role="status" aria-live="polite">Loading workshops.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p><a href="../index.html">Back to Week 6 landing page</a></p>
+  </footer>
+</body>
+</html>

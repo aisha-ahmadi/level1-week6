@@ -1,0 +1,123 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  max-width: 48rem;
+  margin: 0 auto;
+  padding: 1.25rem;
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+  color: #24213d;
+  background: #f7f4ff;
+}
+
+header,
+main,
+footer {
+  width: 100%;
+}
+
+header {
+  border-bottom: 2px solid #725a8f;
+}
+
+h1,
+h2,
+p,
+li {
+  overflow-wrap: anywhere;
+}
+
+section {
+  padding: 1.25rem 0;
+}
+
+form {
+  display: grid;
+  gap: 0.75rem;
+  max-width: 32rem;
+}
+
+label {
+  font-weight: 700;
+}
+
+input,
+button {
+  min-height: 44px;
+  border-radius: 0.4rem;
+  font: inherit;
+}
+
+input {
+  width: 100%;
+  padding: 0.65rem 0.75rem;
+  border: 2px solid #77718f;
+  background: #ffffff;
+}
+
+button {
+  justify-self: start;
+  padding: 0.65rem 1rem;
+  border: 2px solid #4c3a67;
+  color: #ffffff;
+  background: #4c3a67;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #36284d;
+}
+
+input:focus-visible,
+button:focus-visible,
+a:focus-visible {
+  outline: 4px solid #b45d00;
+  outline-offset: 3px;
+}
+
+ul {
+  max-width: 32rem;
+  margin: 1rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+li {
+  display: grid;
+  gap: 0.25rem;
+  margin: 0.75rem 0;
+  padding: 0.75rem;
+  border: 2px solid #77718f;
+  border-radius: 0.4rem;
+  background: #ffffff;
+}
+
+#workshop-status {
+  max-width: 32rem;
+  min-height: 1.6em;
+  padding: 0.75rem;
+  border-left: 4px solid #725a8f;
+  background: #ffffff;
+  font-weight: 700;
+}
+
+footer {
+  margin-top: 1rem;
+  border-top: 1px solid #aaa3bb;
+}
+
+footer a {
+  color: #164aa0;
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 1rem;
+  }
+
+  button {
+    width: 100%;
+  }
+}

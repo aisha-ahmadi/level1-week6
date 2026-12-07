@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Midnight Stargazing — Nickname Check-In</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header><h1>Midnight Stargazing Nickname Check-In</h1></header>
+  <main>
+    <section aria-labelledby="activity-heading">
+      <h2 id="activity-heading">Join the Celestial Stargazing Group</h2>
+      <p>Choose a fictional nickname for tonight's pretend midnight stargazing session beneath the Silver Star Sky.</p>
+      <form id="nickname-form">
+        <label for="hiker-nickname">Your fictional stargazing nickname</label>
+        <input id="hiker-nickname" name="nickname" type="text" autocomplete="off" placeholder="Example: Sky" aria-describedby="nickname-help">
+        <p id="nickname-help" class="help">Spaces around a nickname are removed automatically.</p>
+        <button type="submit">Start stargazing</button>
+      </form>
+      <p id="nickname-feedback" role="status" aria-live="polite">Enter your nickname to begin.</p>
+    </section>
+  </main>
+  <footer><p><a href="../../index.html">Back to landing page</a></p></footer>
+</body>
+</html>
