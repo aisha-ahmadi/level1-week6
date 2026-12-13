@@ -14,4 +14,4 @@
 - [x] Required behavior works in this day's own page.
 - [x] `TESTS.md` contains actual observations, not prefilled claims.
 - [x] These explanations match my element and function names and data.
-- [ ] Intended changes are committed, pushed, and visible in my public repository.
+- [x] Intended changes are committed, pushed, and visible in my public repository.
