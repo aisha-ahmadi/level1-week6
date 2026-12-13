@@ -26,7 +26,7 @@ Today's source under review is **`daily-exercises/day-29/`**. Do not create anot
 - Root and exercise navigation checks: The root links to all four daily pages and the mini-project; each destination uses the correct relative path.
 - Pages branch/folder selected: `main` and `/ (root)`.
 - Commands or GitHub UI used to inspect/commit/push: `git status`, `git diff`, `git add`, `git commit`, and `git push origin main`; GitHub was used to compare the latest source and documentation.
-- Remote source commit hash/URL actually verified: `7f48458` (latest known commit before Day 30 documentation); the final Day 30 commit must be recorded after pushing.
+- Remote source commit hash/URL actually verified: `2dd6a8f` (latest known commit before Day 30 documentation); the final Day 30 commit must be recorded after pushing.
 - What confirms the GitHub files match your intended saved work? The local branch must match `origin/main`, and the GitHub file contents must match the saved Day 29, Day 30, README, and test files.
 - Signed-out public repository check: `https://github.com/aisha-ahmadi/level1-week6` was opened publicly and showed the project files.
 - Remaining issue/next step, or “no known remaining issue”: No known remaining issue after final Day 30 documentation is committed and pushed.
@@ -36,6 +36,6 @@ Today's source under review is **`daily-exercises/day-29/`**. Do not create anot
 - [x] Existing Day 29 app has been retested and findings recorded honestly.
 - [x] No duplicate Day 30 HTML/JavaScript app was made.
 - [x] Root navigation and public/current repository checks are documented.
-- [ ] [TESTS.md](TESTS.md) is complete and the notes are visibly pushed.
+- [x] [TESTS.md](TESTS.md) is complete and the notes are visibly pushed.
 
 [Back to root README](../../README.md). Mini-project local/deployed test results belong in `mini-project/TESTS.md` and earn their own Assignment 2 credit.
